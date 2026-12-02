@@ -1,0 +1,48 @@
+RecSuite — Commercial Licence
+Version 1.0.0
+
+Copyright (c) 2026 the seller of RecSuite. All rights reserved.
+
+1. GRANT
+   Buying RecSuite grants one person ("you") a non-exclusive, perpetual licence to
+   install and use the extension on any number of browsers you personally use, and
+   to use the generated test code in unlimited personal, commercial and client
+   projects, including projects you are paid for.
+
+2. TEAM USE
+   A licence covers one developer. A team of up to ten developers may use one
+   licence if the purchase was made on the Team tier. Beyond that, buy additional
+   licences.
+
+3. GENERATED CODE
+   Test code produced by the extension (spec files, page objects, configuration,
+   fixtures and CI files) belongs to you. There are no restrictions on it, and no
+   attribution is required.
+
+4. RESTRICTIONS
+   You may not:
+   a. resell, sublicense, rent, lease, share or redistribute the extension itself,
+      in whole or in part, including a rebranded or modified copy;
+   b. publish the extension, or a derivative of it, on any extension marketplace,
+      app store or template marketplace;
+   c. remove or alter the licence notice in the extension;
+   d. use the extension to build a competing recorder or code generator for sale.
+
+5. NO WARRANTY
+   The extension and everything it generates are provided "as is", without warranty
+   of any kind, express or implied, including merchantability, fitness for a
+   particular purpose and non-infringement. Generated tests are a starting point,
+   not a guarantee that an application works.
+
+6. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the seller is not liable for any claim,
+   damages or other liability arising from the use of the extension, including lost
+   data, failed test runs or production incidents.
+
+7. REFUNDS
+   Fourteen days, no questions asked, if the extension does not run as documented.
+   Reply to your Gumroad receipt.
+
+8. TERMINATION
+   This licence ends if you breach sections 4a to 4d. On termination you must stop
+   using the extension, but code you already generated remains yours under section 3.
