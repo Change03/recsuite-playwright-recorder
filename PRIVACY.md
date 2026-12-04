@@ -27,24 +27,25 @@ identifier of yours is included. The answer is cached for 14 days so the extensi
 
 ## Permissions and why each one exists
 
+The table describes version 1.0.1. Version 1.0.0 also requested `activeTab` and `tabs`.
+
 | Permission | Why |
 | --- | --- |
-| `activeTab`, `scripting` | attach the recorder to the tab you press Start on |
-| `http://*/*`, `https://*/*` | keep recording across page navigations in that tab |
+| `scripting` | attach the recorder when you start a recording |
+| `http://*/*`, `https://*/*` | follow page navigations in the selected tab, including between sites, and contact Gumroad when you verify a licence |
 | `storage` | keep the current recording and your settings |
 | `sidePanel` | the recorder panel |
-| `tabs` | know which tab is being recorded |
 | `downloads` | save the exported spec and project ZIP |
 
-The extension does not read cookies, does not touch `localStorage` of the pages you visit, and does not run on
-pages where you have not started a recording. The recorder is registered only while a recording is running and
-is unregistered when you press Stop or Finish.
+RecSuite leaves site cookies and `localStorage` untouched. During a recording, Chrome registers scripts for
+HTTP and HTTPS pages. Only the selected tab contributes steps to the recording. Pressing Stop or Finish
+unregisters the scripts for future page loads.
 
 ## Passwords
 
 A field detected as a credential (`type="password"`, `autocomplete` for passwords/one-time codes/cards, or a name
-containing pass/secret/token/otp/card/cvc/ssn/iban) is recorded as an environment variable name. Its value is
-never read out of the page and never stored.
+containing pass/secret/token/otp/card/cvc/ssn/iban) is represented by an environment variable name in the
+export. Version 1.0.1 skips reading the input value when buffering an edit to a detected credential field.
 
 ## Contact
 
